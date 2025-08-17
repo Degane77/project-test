@@ -1,0 +1,148 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abdiqani | Home</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="logo-dot"></span>Abdiqani</a>
+      <nav id="nav-menu" class="nav-links">
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a href="about.html" class="nav-link"><i class="fa-solid fa-user"></i><span>About</span></a>
+        <a href="projects.html" class="nav-link"><i class="fa-solid fa-diagram-project"></i><span>Projects</span></a>
+        <a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+        <a href="login.html" class="nav-link"><i class="fa-solid fa-right-to-bracket"></i><span>Login</span></a>
+        <a href="signup.html" class="nav-link btn-small"><i class="fa-solid fa-user-plus"></i><span>Signup</span></a>
+      </nav>
+      <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello There 👋</p>
+          <h1>I’m <span class="accent">Abdiqani Bashiir Hussein</span>, a Somali Full-Stack Developer.</h1>
+          <p class="lead">I build modern and creative web applications with <strong>React</strong>, <strong>Node</strong>, <strong>JavaScript</strong> and the <strong>MERN</strong> stack.</p>
+          <div class="actions">
+            <a href="projects.html" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> View Portfolio</a>
+            <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-handshake"></i> Hire Me</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="blob"></div>
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=1200&auto=format&fit=crop" alt="Profile of Abdiqani Bashiir Hussein"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- Some Projects -->
+    <section class="section" id="some-projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>Some Projects</h2>
+          <p>Selected work across web apps and interfaces.</p>
+        </div>
+        <div class="grid cards-3">
+          <article class="card">
+            <img src="https://picsum.photos/seed/p1/600/400" alt="Project 1"/>
+            <div class="card-body">
+              <h3>MERN Task Manager</h3>
+              <p>A full-stack task management system with authentication and role-based access.</p>
+              <a href="projects.html" class="link">View details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/p2/600/400" alt="Project 2"/>
+            <div class="card-body">
+              <h3>Doctor Directory</h3>
+              <p>MERN CRUD app with image & certificate uploads using Multer and MongoDB.</p>
+              <a href="projects.html" class="link">View details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://picsum.photos/seed/p3/600/400" alt="Project 3"/>
+            <div class="card-body">
+              <h3>Article Hub</h3>
+              <p>Magazine-style articles with likes, media embeds, and responsive design.</p>
+              <a href="projects.html" class="link">View details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Skills</h2>
+          <p>Tools and technologies I use daily.</p>
+        </div>
+        <div class="grid skills">
+          <div class="skill"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+          <div class="skill"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+          <div class="skill"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+          <div class="skill"><i class="fa-brands fa-react"></i><span>React</span></div>
+          <div class="skill"><i class="fa-brands fa-node"></i><span>Node</span></div>
+          <div class="skill"><i class="fa-solid fa-database"></i><span>MongoDB</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-brand"><span class="logo-dot"></span>Abdiqani</h3>
+        <p class="footer-text">Modern, creative, and scalable web solutions with a focus on UX and performance.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Useful Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Signup</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i> +252 61 135 5379</li>
+          <li><i class="fa-solid fa-envelope"></i> abdiqani@gmail.com</li>
+        </ul>
+        <div class="footer-actions">
+          <a href="contact.html" class="btn btn-primary">Contact Me</a>
+          <a href="projects.html" class="btn btn-outline">View Projects</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Abdiqani Bashiir Hussein. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
